@@ -223,3 +223,64 @@ export {
 };
 
 export default chalk;
+
+// Named style exports for destructured imports: `import {red, bold} from 'chalk'`
+export const {
+	// Modifiers
+	reset,
+	bold,
+	dim,
+	italic,
+	underline,
+	overline,
+	inverse,
+	hidden,
+	strikethrough,
+	visible,
+	// Foreground colors
+	black,
+	red,
+	green,
+	yellow,
+	blue,
+	magenta,
+	cyan,
+	white,
+	blackBright,
+	gray,
+	grey,
+	redBright,
+	greenBright,
+	yellowBright,
+	blueBright,
+	magentaBright,
+	cyanBright,
+	whiteBright,
+	// Background colors
+	bgBlack,
+	bgRed,
+	bgGreen,
+	bgYellow,
+	bgBlue,
+	bgMagenta,
+	bgCyan,
+	bgWhite,
+	bgBlackBright,
+	bgGray,
+	bgGrey,
+	bgRedBright,
+	bgGreenBright,
+	bgYellowBright,
+	bgBlueBright,
+	bgMagentaBright,
+	bgCyanBright,
+	bgWhiteBright,
+} = chalk;
+
+// Color model functions (wrapped to preserve correct `this` binding)
+export const rgb = (...arguments_) => chalk.rgb(...arguments_);
+export const hex = (...arguments_) => chalk.hex(...arguments_);
+export const ansi256 = (...arguments_) => chalk.ansi256(...arguments_);
+export const bgRgb = (...arguments_) => chalk.bgRgb(...arguments_);
+export const bgHex = (...arguments_) => chalk.bgHex(...arguments_);
+export const bgAnsi256 = (...arguments_) => chalk.bgAnsi256(...arguments_);

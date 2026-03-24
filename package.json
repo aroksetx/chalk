@@ -68,7 +68,8 @@
 			"@typescript-eslint/consistent-type-imports": "off",
 			"@typescript-eslint/consistent-type-exports": "off",
 			"@typescript-eslint/consistent-type-definitions": "off",
-			"unicorn/expiring-todo-comments": "off"
+			"unicorn/expiring-todo-comments": "off",
+			"import/no-named-as-default-member": "off"
 		}
 	},
 	"c8": {

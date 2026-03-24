@@ -323,3 +323,65 @@ Basic color names. The combination of foreground and background color names.
 export const colors: readonly Color[];
 
 export default chalk;
+
+// Named exports for destructured/named imports: `import {red, bold} from 'chalk'`
+
+// Modifiers
+export const reset: ChalkInstance;
+export const bold: ChalkInstance;
+export const dim: ChalkInstance;
+export const italic: ChalkInstance;
+export const underline: ChalkInstance;
+export const overline: ChalkInstance;
+export const inverse: ChalkInstance;
+export const hidden: ChalkInstance;
+export const strikethrough: ChalkInstance;
+export const visible: ChalkInstance;
+
+// Foreground colors
+export const black: ChalkInstance;
+export const red: ChalkInstance;
+export const green: ChalkInstance;
+export const yellow: ChalkInstance;
+export const blue: ChalkInstance;
+export const magenta: ChalkInstance;
+export const cyan: ChalkInstance;
+export const white: ChalkInstance;
+export const blackBright: ChalkInstance;
+export const gray: ChalkInstance;
+export const grey: ChalkInstance;
+export const redBright: ChalkInstance;
+export const greenBright: ChalkInstance;
+export const yellowBright: ChalkInstance;
+export const blueBright: ChalkInstance;
+export const magentaBright: ChalkInstance;
+export const cyanBright: ChalkInstance;
+export const whiteBright: ChalkInstance;
+
+// Background colors
+export const bgBlack: ChalkInstance;
+export const bgRed: ChalkInstance;
+export const bgGreen: ChalkInstance;
+export const bgYellow: ChalkInstance;
+export const bgBlue: ChalkInstance;
+export const bgMagenta: ChalkInstance;
+export const bgCyan: ChalkInstance;
+export const bgWhite: ChalkInstance;
+export const bgBlackBright: ChalkInstance;
+export const bgGray: ChalkInstance;
+export const bgGrey: ChalkInstance;
+export const bgRedBright: ChalkInstance;
+export const bgGreenBright: ChalkInstance;
+export const bgYellowBright: ChalkInstance;
+export const bgBlueBright: ChalkInstance;
+export const bgMagentaBright: ChalkInstance;
+export const bgCyanBright: ChalkInstance;
+export const bgWhiteBright: ChalkInstance;
+
+// Color model functions
+export const rgb: (red: number, green: number, blue: number) => ChalkInstance;
+export const hex: (color: string) => ChalkInstance;
+export const ansi256: (index: number) => ChalkInstance;
+export const bgRgb: (red: number, green: number, blue: number) => ChalkInstance;
+export const bgHex: (color: string) => ChalkInstance;
+export const bgAnsi256: (index: number) => ChalkInstance;
